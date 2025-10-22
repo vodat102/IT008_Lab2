@@ -1,0 +1,8 @@
+C:\LAB_IT008\LAB2\Menu\obj\Debug\Menu.csproj.AssemblyReference.cache
+C:\LAB_IT008\LAB2\Menu\obj\Debug\Menu.csproj.CoreCompileInputs.cache
+C:\LAB_IT008\LAB2\Menu\bin\Debug\Menu.exe.config
+C:\LAB_IT008\LAB2\Menu\bin\Debug\Menu.exe
+C:\LAB_IT008\LAB2\Menu\bin\Debug\Menu.pdb
+C:\LAB_IT008\LAB2\Menu\obj\Debug\Menu.exe
+C:\LAB_IT008\LAB2\Menu\obj\Debug\Menu.pdb
+C:\LAB_IT008\LAB2\Menu\obj\Debug\Menu.exe.config
